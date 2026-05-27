@@ -1,0 +1,2 @@
+import { content } from "@/data/content";
+export function Pricing(){return <section id="pricing" className="section"><div className="container"><div className="eyebrow">Cennik</div><h2>Pakiety strony</h2><div className="grid pricing">{content.pricing.map((p)=><article className="card" key={p.name}><h3>{p.name}</h3><h2>{p.price}</h2>{p.features.map(f=><p key={f}>✓ {f}</p>)}</article>)}</div></div></section>}

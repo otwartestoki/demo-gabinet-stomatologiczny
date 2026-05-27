@@ -1,0 +1,189 @@
+{
+  // Plik do głównego folderu projektu:
+  // C:\Users\HP\Documents\luminso-starter\luminso.image-prompts.config.jsonc
+  //
+  // ZASADA:
+  // Nazwy plików w "target" i "saveAs" są dopasowane 1:1 do aktualnego src/config/media.ts.
+  // Generator ma podpowiadać dokładnie te nazwy, które potem podmieniasz w public/media/.
+  //
+  // Jeżeli AI wygeneruje PNG, zapisz go pod tą samą nazwą bazową, ale jako .webp albo zmień media.ts na .png.
+  // Aktualny projekt według media.ts używa .webp dla zdjęć, więc najbezpieczniej konwertować PNG -> WEBP
+  // i podmieniać pliki .webp bez ruszania kodu.
+
+  "company": {
+    "name": "ERDENTIKA",
+    "branch": "dentysta",
+    "city": "Łódź"
+  },
+
+  "brand": {
+    "primary": "#0ea5e9",
+    "secondary": "#e0f2fe",
+    "accent": "#14b8a6"
+  },
+
+  "siteStyle": "Medyczny jasny — jasny, spokojny układ z miękkimi kartami i mocnym CTA",
+
+  "namingRules": {
+    "sourceOfTruth": "src/config/media.ts",
+    "publicFolder": "public/media/",
+    "important": [
+      "Nie wymyślaj nowych nazw plików.",
+      "Używaj dokładnie nazw z pola saveAs.",
+      "Jeśli generator AI pobiera obraz jako .png, po pobraniu zmień/konwertuj plik na nazwę z saveAs, np. hero.webp.",
+      "Jeśli nie chcesz konwertować do .webp, wtedy trzeba osobno zmienić src/config/media.ts na .png."
+    ]
+  },
+
+  "assets": [
+    {
+      "id": "hero",
+      "priority": "MUST HAVE",
+      "target": "/media/hero.webp",
+      "saveAs": "public/media/hero.webp",
+      "replaceFileName": "hero.webp",
+      "usedBy": [
+        "media.openGraph.default",
+        "media.images.hero",
+        "media.images.services"
+      ],
+      "usage": "Główne zdjęcie hero oraz obecnie także zdjęcie dla usług. To jest najważniejszy plik do podmiany, jeżeli nie zmienia się hero.",
+      "promptGoal": "naturalne zdjęcie pokazujące klimat firmy ERDENTIKA; ma pasować do hero i nie dominować nad tekstem",
+      "aspect": "16:10 albo 4:3",
+      "composition": "szeroki kadr, dużo spokojnego miejsca po jednej stronie pod tekst strony",
+      "fileInstruction": "Po wygenerowaniu zapisz/konwertuj obraz dokładnie jako: public/media/hero.webp"
+    },
+    {
+      "id": "about",
+      "priority": "MUST HAVE",
+      "target": "/media/about.webp",
+      "saveAs": "public/media/about.webp",
+      "replaceFileName": "about.webp",
+      "usedBy": ["media.images.about"],
+      "usage": "Zdjęcie do sekcji o firmie / o nas.",
+      "promptGoal": "naturalne zdjęcie gabinetu, zespołu lub spokojnego momentu obsługi pacjenta",
+      "aspect": "4:3",
+      "composition": "naturalne, dokumentalne ujęcie, bez sztucznego pozowania",
+      "fileInstruction": "Po wygenerowaniu zapisz/konwertuj obraz dokładnie jako: public/media/about.webp"
+    },
+    {
+      "id": "pricing",
+      "priority": "NICE TO HAVE",
+      "target": "/media/pricing.webp",
+      "saveAs": "public/media/pricing.webp",
+      "replaceFileName": "pricing.webp",
+      "usedBy": ["media.images.pricing"],
+      "usage": "Zdjęcie pomocnicze do sekcji cennika/oferty.",
+      "promptGoal": "subtelny detal branżowy, np. recepcja, karta wizyty, spokojny detal gabinetu",
+      "aspect": "4:3",
+      "composition": "czysty kadr, bez mocnego obiektu na pierwszym planie",
+      "fileInstruction": "Po wygenerowaniu zapisz/konwertuj obraz dokładnie jako: public/media/pricing.webp"
+    },
+    {
+      "id": "contact",
+      "priority": "MUST HAVE",
+      "target": "/media/contact.webp",
+      "saveAs": "public/media/contact.webp",
+      "replaceFileName": "contact.webp",
+      "usedBy": ["media.images.contact"],
+      "usage": "Zdjęcie / grafika do sekcji kontaktowej.",
+      "promptGoal": "fragment recepcji, wejścia lub stanowiska obsługi, spokojny profesjonalny klimat",
+      "aspect": "4:3 albo 16:10",
+      "composition": "dużo światła, czytelny, naturalny kadr",
+      "fileInstruction": "Po wygenerowaniu zapisz/konwertuj obraz dokładnie jako: public/media/contact.webp"
+    },
+    {
+      "id": "before",
+      "priority": "NICE TO HAVE",
+      "target": "/media/before.webp",
+      "saveAs": "public/media/before.webp",
+      "replaceFileName": "before.webp",
+      "usedBy": ["media.images.before"],
+      "usage": "Grafika porównawcza PRZED, jeśli dana sekcja jest używana w starterze.",
+      "promptGoal": "neutralny, realistyczny kadr typu przed zabiegiem / przed zmianą, bez drastycznych detali medycznych",
+      "aspect": "4:3",
+      "composition": "czysty, spokojny kadr, bez tekstu i bez logo",
+      "fileInstruction": "Po wygenerowaniu zapisz/konwertuj obraz dokładnie jako: public/media/before.webp"
+    },
+    {
+      "id": "after",
+      "priority": "NICE TO HAVE",
+      "target": "/media/after.webp",
+      "saveAs": "public/media/after.webp",
+      "replaceFileName": "after.webp",
+      "usedBy": ["media.images.after"],
+      "usage": "Grafika porównawcza PO, jeśli dana sekcja jest używana w starterze.",
+      "promptGoal": "neutralny, realistyczny kadr typu po zabiegu / po zmianie, estetyczny i naturalny, bez przesady",
+      "aspect": "4:3",
+      "composition": "spójny kadr z before, naturalne światło, bez tekstu i bez logo",
+      "fileInstruction": "Po wygenerowaniu zapisz/konwertuj obraz dokładnie jako: public/media/after.webp"
+    },
+    {
+      "id": "gallery-1",
+      "priority": "MUST HAVE",
+      "target": "/media/gallery-1.webp",
+      "saveAs": "public/media/gallery-1.webp",
+      "replaceFileName": "gallery-1.webp",
+      "usedBy": ["media.gallery[0]"],
+      "usage": "Pierwsze zdjęcie galerii / slidera.",
+      "promptGoal": "naturalne zdjęcie wnętrza gabinetu lub recepcji",
+      "aspect": "4:3",
+      "composition": "jedno mocne, ale naturalne zdjęcie do galerii",
+      "fileInstruction": "Po wygenerowaniu zapisz/konwertuj obraz dokładnie jako: public/media/gallery-1.webp"
+    },
+    {
+      "id": "gallery-2",
+      "priority": "NICE TO HAVE",
+      "target": "/media/gallery-2.webp",
+      "saveAs": "public/media/gallery-2.webp",
+      "replaceFileName": "gallery-2.webp",
+      "usedBy": ["media.gallery[1]"],
+      "usage": "Drugie zdjęcie galerii / slidera.",
+      "promptGoal": "detal branżowy, narzędzia dentystyczne pokazane naturalnie na stanowisku",
+      "aspect": "4:3",
+      "composition": "naturalny detal, bez przesadnego retuszu",
+      "fileInstruction": "Po wygenerowaniu zapisz/konwertuj obraz dokładnie jako: public/media/gallery-2.webp"
+    },
+    {
+      "id": "gallery-3",
+      "priority": "NICE TO HAVE",
+      "target": "/media/gallery-3.webp",
+      "saveAs": "public/media/gallery-3.webp",
+      "replaceFileName": "gallery-3.webp",
+      "usedBy": ["media.gallery[2]"],
+      "usage": "Trzecie zdjęcie galerii / slidera.",
+      "promptGoal": "spokojny kadr z gabinetu, fotel dentystyczny lub fragment stanowiska pracy",
+      "aspect": "4:3",
+      "composition": "naturalne światło, realistyczna perspektywa",
+      "fileInstruction": "Po wygenerowaniu zapisz/konwertuj obraz dokładnie jako: public/media/gallery-3.webp"
+    }
+  ],
+
+  "notInCurrentMediaTs": [
+    {
+      "id": "section-bg-soft",
+      "target": "/media/section-bg-soft.webp",
+      "saveAs": "public/media/section-bg-soft.webp",
+      "whyNotGeneratedByDefault": "Tego pliku nie ma w aktualnym src/config/media.ts, więc jego podmiana nic nie zmieni, dopóki nie podepniesz go w kodzie albo configu."
+    }
+  ],
+
+  "globalPromptRules": [
+    "fotorealistyczne zdjęcie",
+    "naturalne światło",
+    "realistyczna perspektywa",
+    "bez napisów",
+    "bez logo",
+    "bez watermarków",
+    "bez tekstu na grafice",
+    "bez CGI",
+    "bez 3D",
+    "bez sztucznego efektu renderu",
+    "bez przesadnego luksusu",
+    "naturalni ludzie tylko wtedy, gdy pasuje do branży",
+    "bez plastikowych poz i przesadnego retuszu",
+    "kolory subtelnie zgodne z marką"
+  ],
+
+  "outputInstructionTemplate": "WAŻNE: nie wymyślaj nazwy pliku. Po wygenerowaniu zapisz/konwertuj obraz dokładnie jako: {saveAs}. W kodzie będzie używany jako: {target}. Podmieniany plik: {replaceFileName}."
+}

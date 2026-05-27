@@ -1,0 +1,166 @@
+{
+  "generatedFrom": "luminso.config.jsonc",
+  "brand": {
+    "name": "ERDENTIKA",
+    "type": "dentysta",
+    "city": "Łódź",
+    "address": "Józefa Elsnera 19, 92-504 Łódź",
+    "logoText": "E",
+    "primary": "#0ea5e9",
+    "secondary": "#e0f2fe",
+    "accent": "#14b8a6",
+    "background": "#f8fbff",
+    "foreground": "#0f172a",
+    "styleName": "Medyczny jasny",
+    "styleDescription": "Jasny, spokojny układ z miękkimi kartami i mocnym CTA.",
+    "decorative": "geometric",
+    "radius": "sharp",
+    "heroVariant": "background-photo",
+    "galleryAspect": "square"
+  },
+  "prompts": [
+    {
+      "id": "hero",
+      "category": "hero",
+      "priority": "MUST HAVE",
+      "title": "Hero — główna grafika strony",
+      "target": "/media/hero.webp",
+      "saveAs": "public/media/hero.webp",
+      "suggestedFileName": "erdentika-hero.webp",
+      "aspect": "szeroki kadr 16:10 albo 4:3, dużo spokojnej przestrzeni po jednej stronie",
+      "prompt": "Wygeneruj fotorealistyczną grafikę dla strony internetowej firmy ERDENTIKA.\nBranża: dentysta. Lokalizacja: Łódź, Józefa Elsnera 19, 92-504 Łódź.\nCel grafiki: główna grafika hero; ma budować klimat firmy i zostawiać miejsce na tekst strony.\nDocelowe użycie w projekcie: /media/hero.webp.\nKadr / proporcje: szeroki kadr 16:10 albo 4:3, dużo spokojnej przestrzeni po jednej stronie.\nCo ma być pokazane: naturalny klimat firmy ERDENTIKA, miejsce pracy, obsługa klienta albo branżowy detal bez dominowania nad tekstem.\nLosowy kierunek kadru: ujęcie zza ramienia, bez patrzenia prosto w obiektyw.\nKlimat: jasny, lokalny i wiarygodny charakter.\nTło: jasna ściana, fragment wyposażenia i spokojna głębia ostrości.\nŚwiatło: neutralne światło wnętrza, bez mocnych cieni.\nStyl fotograficzny: real-life reportage style, clean composition, authentic location, no stock-photo feeling.\nZasady: fotorealistyczne zdjęcie, naturalne światło, realistyczna perspektywa; bez napisów, bez watermarków, bez tekstu na grafice; bez CGI, bez 3D, bez sztucznego renderu, bez plastikowego retuszu; bez agresywnej reklamy, bez kolażu, bez ramki, bez mockupu UI; kolory subtelnie zgodne z marką: primary #0ea5e9, secondary #e0f2fe, accent #14b8a6; styl strony: Medyczny jasny — Jasny, spokojny układ z miękkimi kartami i mocnym CTA.; charakter układu: radius sharp, dekoracje geometric, hero background-photo; naturalni ludzie tylko wtedy, gdy pasuje do branży; bez pozowania jak w stocku.\nDodatkowy zakaz: napisy, banery, plakaty, chaos w tle, mocny obiekt centralnie zasłaniający tekst.\nZapisz wygenerowany plik jako: public/media/hero.webp. W kodzie będzie używany jako: /media/hero.webp."
+    },
+    {
+      "id": "logo",
+      "category": "logo",
+      "priority": "MUST HAVE",
+      "title": "Logo — znak firmowy do headera",
+      "target": "/media/brand/logo.png",
+      "saveAs": "public/media/brand/logo.png",
+      "suggestedFileName": "erdentika-logo.png",
+      "aspect": "poziomy znak/logo, najlepiej transparentne tło, wersja do headera",
+      "prompt": "Wygeneruj logo / znak firmowy dla strony internetowej firmy ERDENTIKA.\nBranża: dentysta. Lokalizacja: Łódź, Józefa Elsnera 19, 92-504 Łódź.\nCel grafiki: logo do headera i stopki; powinno być czytelne na stronie i pasować do stylu z konfiguracji.\nDocelowe użycie w projekcie: /media/brand/logo.png.\nKadr / proporcje: poziomy znak/logo, najlepiej transparentne tło, wersja do headera.\nCo ma być pokazane: nazwa ERDENTIKA, opcjonalny monogram E; prosta identyfikacja dla branży dentysta.\nKierunek logo: prosty znak firmowy + czytelna nazwa, bez skomplikowanej ilustracji.\nKolorystyka: #0ea5e9, #e0f2fe, #14b8a6; wersja czytelna na jasnym i ciemnym tle.\nStyl: nowoczesny, prosty, lokalna firma, bez efektów 3D i bez mockupu na ścianie.\nZasady: fotorealistyczne zdjęcie, naturalne światło, realistyczna perspektywa; bez napisów, bez watermarków, bez tekstu na grafice; bez CGI, bez 3D, bez sztucznego renderu, bez plastikowego retuszu; bez agresywnej reklamy, bez kolażu, bez ramki, bez mockupu UI; kolory subtelnie zgodne z marką: primary #0ea5e9, secondary #e0f2fe, accent #14b8a6; styl strony: Medyczny jasny — Jasny, spokojny układ z miękkimi kartami i mocnym CTA.; charakter układu: radius sharp, dekoracje geometric, hero background-photo.\nDodatkowy zakaz: fotorealistyczne zdjęcie, mockup na wizytówce, efekt 3D, skomplikowany herb, drobny nieczytelny tekst.\nZapisz wygenerowany plik jako: public/media/brand/logo.png. W kodzie będzie używany jako: /media/brand/logo.png."
+    },
+    {
+      "id": "section-bg-light",
+      "category": "background",
+      "priority": "NICE TO HAVE",
+      "title": "Tło sekcji — jasne",
+      "target": "/media/backgrounds/section-bg-light.webp",
+      "saveAs": "public/media/backgrounds/section-bg-light.webp",
+      "suggestedFileName": "erdentika-section-bg-light.webp",
+      "aspect": "bardzo szerokie tło 16:9 lub 21:9, dużo pustej przestrzeni, niska kontrastowość",
+      "prompt": "Wygeneruj fotorealistyczną grafikę dla strony internetowej firmy ERDENTIKA.\nBranża: dentysta. Lokalizacja: Łódź, Józefa Elsnera 19, 92-504 Łódź.\nCel grafiki: subtelne jasne tło sekcji; ma być prawie neutralne i nie odciągać uwagi od treści.\nDocelowe użycie w projekcie: /media/backgrounds/section-bg-light.webp.\nKadr / proporcje: bardzo szerokie tło 16:9 lub 21:9, dużo pustej przestrzeni, niska kontrastowość.\nCo ma być pokazane: delikatny motyw związany z branżą dentysta, jasne tło zgodne z #e0f2fe.\nLosowy kierunek kadru: lekki kadr z boku, dużo spokojnej przestrzeni po jednej stronie.\nKlimat: jasny, lokalny i wiarygodny charakter.\nTło: jasna ściana, fragment wyposażenia i spokojna głębia ostrości.\nŚwiatło: neutralne światło wnętrza, bez mocnych cieni.\nStyl fotograficzny: real-life reportage style, clean composition, authentic location, no stock-photo feeling.\nZasady: fotorealistyczne zdjęcie, naturalne światło, realistyczna perspektywa; bez napisów, bez watermarków, bez tekstu na grafice; bez CGI, bez 3D, bez sztucznego renderu, bez plastikowego retuszu; bez agresywnej reklamy, bez kolażu, bez ramki, bez mockupu UI; kolory subtelnie zgodne z marką: primary #0ea5e9, secondary #e0f2fe, accent #14b8a6; styl strony: Medyczny jasny — Jasny, spokojny układ z miękkimi kartami i mocnym CTA.; charakter układu: radius sharp, dekoracje geometric, hero background-photo; naturalni ludzie tylko wtedy, gdy pasuje do branży; bez pozowania jak w stocku.\nDodatkowy zakaz: mocne twarze, centralny obiekt, kontrastowe wzory, tekst, logo, widoczne marki sprzętu.\nZapisz wygenerowany plik jako: public/media/backgrounds/section-bg-light.webp. W kodzie będzie używany jako: /media/backgrounds/section-bg-light.webp."
+    },
+    {
+      "id": "section-bg-dark",
+      "category": "background",
+      "priority": "NICE TO HAVE",
+      "title": "Tło sekcji — ciemne",
+      "target": "/media/backgrounds/section-bg-dark.webp",
+      "saveAs": "public/media/backgrounds/section-bg-dark.webp",
+      "suggestedFileName": "erdentika-section-bg-dark.webp",
+      "aspect": "bardzo szerokie tło 16:9 lub 21:9, ciemne, spokojne, bez mocnego obiektu na środku",
+      "prompt": "Wygeneruj fotorealistyczną grafikę dla strony internetowej firmy ERDENTIKA.\nBranża: dentysta. Lokalizacja: Łódź, Józefa Elsnera 19, 92-504 Łódź.\nCel grafiki: subtelne ciemne tło sekcji kontrastowej; ma pasować do eleganckich bloków i CTA.\nDocelowe użycie w projekcie: /media/backgrounds/section-bg-dark.webp.\nKadr / proporcje: bardzo szerokie tło 16:9 lub 21:9, ciemne, spokojne, bez mocnego obiektu na środku.\nCo ma być pokazane: ciemniejszy, elegancki detal branżowy dla dentysta, delikatne akcenty w kolorze #14b8a6.\nLosowy kierunek kadru: ujęcie zza ramienia, bez patrzenia prosto w obiektyw.\nKlimat: czysty, uporządkowany, nowoczesny klimat.\nTło: fragment wnętrza firmy w tle.\nŚwiatło: światło naturalne zmieszane z subtelnym oświetleniem wnętrza.\nStyl fotograficzny: natural documentary photo, miękkie światło dzienne, realistyczna perspektywa.\nZasady: fotorealistyczne zdjęcie, naturalne światło, realistyczna perspektywa; bez napisów, bez watermarków, bez tekstu na grafice; bez CGI, bez 3D, bez sztucznego renderu, bez plastikowego retuszu; bez agresywnej reklamy, bez kolażu, bez ramki, bez mockupu UI; kolory subtelnie zgodne z marką: primary #0ea5e9, secondary #e0f2fe, accent #14b8a6; styl strony: Medyczny jasny — Jasny, spokojny układ z miękkimi kartami i mocnym CTA.; charakter układu: radius sharp, dekoracje geometric, hero background-photo; naturalni ludzie tylko wtedy, gdy pasuje do branży; bez pozowania jak w stocku.\nDodatkowy zakaz: czarne puste tło bez kontekstu, neonowy cyberpunk, mocne światła, tekst, logo, agresywny kontrast.\nZapisz wygenerowany plik jako: public/media/backgrounds/section-bg-dark.webp. W kodzie będzie używany jako: /media/backgrounds/section-bg-dark.webp."
+    },
+    {
+      "id": "service-stomatologia-zachowawcza",
+      "category": "service",
+      "priority": "MUST HAVE",
+      "title": "Usługa — Stomatologia zachowawcza",
+      "target": "/media/services/stomatologia-zachowawcza.webp",
+      "saveAs": "public/media/services/stomatologia-zachowawcza.webp",
+      "suggestedFileName": "erdentika-service-stomatologia-zachowawcza.webp",
+      "aspect": "kadr 4:3 lub 16:9, czytelny na karcie usługi, naturalny detal zamiast sceny reklamowej",
+      "prompt": "Wygeneruj fotorealistyczną grafikę dla strony internetowej firmy ERDENTIKA.\nBranża: dentysta. Lokalizacja: Łódź, Józefa Elsnera 19, 92-504 Łódź.\nCel grafiki: grafika obrazująca usługę: Stomatologia zachowawcza; do karty usługi i/lub podstrony usługi.\nDocelowe użycie w projekcie: /media/services/stomatologia-zachowawcza.webp.\nKadr / proporcje: kadr 4:3 lub 16:9, czytelny na karcie usługi, naturalny detal zamiast sceny reklamowej.\nCo ma być pokazane: Stomatologia zachowawcza. Leczenie próchnicy, wypełnienia i profilaktyka w spokojnych warunkach..\nLosowy kierunek kadru: ujęcie z poziomu człowieka, bez sztucznej perspektywy i bez efektu reklamy stockowej.\nKlimat: czysty, uporządkowany, nowoczesny klimat.\nTło: jasna ściana, fragment wyposażenia i spokojna głębia ostrości.\nŚwiatło: neutralne światło wnętrza, bez mocnych cieni.\nStyl fotograficzny: real-life reportage style, clean composition, authentic location, no stock-photo feeling.\nZasady: fotorealistyczne zdjęcie, naturalne światło, realistyczna perspektywa; bez napisów, bez watermarków, bez tekstu na grafice; bez CGI, bez 3D, bez sztucznego renderu, bez plastikowego retuszu; bez agresywnej reklamy, bez kolażu, bez ramki, bez mockupu UI; kolory subtelnie zgodne z marką: primary #0ea5e9, secondary #e0f2fe, accent #14b8a6; styl strony: Medyczny jasny — Jasny, spokojny układ z miękkimi kartami i mocnym CTA.; charakter układu: radius sharp, dekoracje geometric, hero background-photo; naturalni ludzie tylko wtedy, gdy pasuje do branży; bez pozowania jak w stocku.\nDodatkowy zakaz: drastyczne ujęcia, zbliżenia medyczne, krew, igły na pierwszym planie, przesadny retusz, sztuczny efekt przed/po.\nZapisz wygenerowany plik jako: public/media/services/stomatologia-zachowawcza.webp. W kodzie będzie używany jako: /media/services/stomatologia-zachowawcza.webp."
+    },
+    {
+      "id": "service-profilaktyka",
+      "category": "service",
+      "priority": "MUST HAVE",
+      "title": "Usługa — Profilaktyka",
+      "target": "/media/services/profilaktyka.webp",
+      "saveAs": "public/media/services/profilaktyka.webp",
+      "suggestedFileName": "erdentika-service-profilaktyka.webp",
+      "aspect": "kadr 4:3 lub 16:9, czytelny na karcie usługi, naturalny detal zamiast sceny reklamowej",
+      "prompt": "Wygeneruj fotorealistyczną grafikę dla strony internetowej firmy ERDENTIKA.\nBranża: dentysta. Lokalizacja: Łódź, Józefa Elsnera 19, 92-504 Łódź.\nCel grafiki: grafika obrazująca usługę: Profilaktyka; do karty usługi i/lub podstrony usługi.\nDocelowe użycie w projekcie: /media/services/profilaktyka.webp.\nKadr / proporcje: kadr 4:3 lub 16:9, czytelny na karcie usługi, naturalny detal zamiast sceny reklamowej.\nCo ma być pokazane: Profilaktyka. Higienizacja, konsultacje i plan dalszej opieki..\nLosowy kierunek kadru: ujęcie zza ramienia, bez patrzenia prosto w obiektyw.\nKlimat: subtelnie premium, ale nadal zwyczajnie i prawdziwie.\nTło: recepcja, stanowisko pracy albo naturalny detal branżowy w tle.\nŚwiatło: jasny poranek, delikatny kontrast.\nStyl fotograficzny: editorial photo for a small local business website, natural light, shallow depth of field.\nZasady: fotorealistyczne zdjęcie, naturalne światło, realistyczna perspektywa; bez napisów, bez watermarków, bez tekstu na grafice; bez CGI, bez 3D, bez sztucznego renderu, bez plastikowego retuszu; bez agresywnej reklamy, bez kolażu, bez ramki, bez mockupu UI; kolory subtelnie zgodne z marką: primary #0ea5e9, secondary #e0f2fe, accent #14b8a6; styl strony: Medyczny jasny — Jasny, spokojny układ z miękkimi kartami i mocnym CTA.; charakter układu: radius sharp, dekoracje geometric, hero background-photo; naturalni ludzie tylko wtedy, gdy pasuje do branży; bez pozowania jak w stocku.\nDodatkowy zakaz: drastyczne ujęcia, zbliżenia medyczne, krew, igły na pierwszym planie, przesadny retusz, sztuczny efekt przed/po.\nZapisz wygenerowany plik jako: public/media/services/profilaktyka.webp. W kodzie będzie używany jako: /media/services/profilaktyka.webp."
+    },
+    {
+      "id": "service-wybielanie",
+      "category": "service",
+      "priority": "MUST HAVE",
+      "title": "Usługa — Wybielanie",
+      "target": "/media/services/wybielanie.webp",
+      "saveAs": "public/media/services/wybielanie.webp",
+      "suggestedFileName": "erdentika-service-wybielanie.webp",
+      "aspect": "kadr 4:3 lub 16:9, czytelny na karcie usługi, naturalny detal zamiast sceny reklamowej",
+      "prompt": "Wygeneruj fotorealistyczną grafikę dla strony internetowej firmy ERDENTIKA.\nBranża: dentysta. Lokalizacja: Łódź, Józefa Elsnera 19, 92-504 Łódź.\nCel grafiki: grafika obrazująca usługę: Wybielanie; do karty usługi i/lub podstrony usługi.\nDocelowe użycie w projekcie: /media/services/wybielanie.webp.\nKadr / proporcje: kadr 4:3 lub 16:9, czytelny na karcie usługi, naturalny detal zamiast sceny reklamowej.\nCo ma być pokazane: Wybielanie. Bezpieczne rozjaśnienie uśmiechu z naturalnym efektem..\nLosowy kierunek kadru: ujęcie z poziomu człowieka, bez sztucznej perspektywy i bez efektu reklamy stockowej.\nKlimat: czysty, uporządkowany, nowoczesny klimat.\nTło: recepcja, stanowisko pracy albo naturalny detal branżowy w tle.\nŚwiatło: jasny poranek, delikatny kontrast.\nStyl fotograficzny: editorial photo for a small local business website, natural light, shallow depth of field.\nZasady: fotorealistyczne zdjęcie, naturalne światło, realistyczna perspektywa; bez napisów, bez watermarków, bez tekstu na grafice; bez CGI, bez 3D, bez sztucznego renderu, bez plastikowego retuszu; bez agresywnej reklamy, bez kolażu, bez ramki, bez mockupu UI; kolory subtelnie zgodne z marką: primary #0ea5e9, secondary #e0f2fe, accent #14b8a6; styl strony: Medyczny jasny — Jasny, spokojny układ z miękkimi kartami i mocnym CTA.; charakter układu: radius sharp, dekoracje geometric, hero background-photo; naturalni ludzie tylko wtedy, gdy pasuje do branży; bez pozowania jak w stocku.\nDodatkowy zakaz: drastyczne ujęcia, zbliżenia medyczne, krew, igły na pierwszym planie, przesadny retusz, sztuczny efekt przed/po.\nZapisz wygenerowany plik jako: public/media/services/wybielanie.webp. W kodzie będzie używany jako: /media/services/wybielanie.webp."
+    },
+    {
+      "id": "owner-about",
+      "category": "about",
+      "priority": "MUST HAVE",
+      "title": "O nas — zdjęcie właściciela",
+      "target": "/media/owner.webp",
+      "saveAs": "public/media/owner.webp",
+      "suggestedFileName": "erdentika-owner-about.webp",
+      "aspect": "portret poziomy lub pionowy 4:5, naturalne światło, miejsce pracy w tle",
+      "prompt": "Wygeneruj fotorealistyczną grafikę dla strony internetowej firmy ERDENTIKA.\nBranża: dentysta. Lokalizacja: Łódź, Józefa Elsnera 19, 92-504 Łódź.\nCel grafiki: zdjęcie właściciela lub osoby prowadzącej firmę do sekcji o nas.\nDocelowe użycie w projekcie: /media/owner.webp.\nKadr / proporcje: portret poziomy lub pionowy 4:5, naturalne światło, miejsce pracy w tle.\nCo ma być pokazane: właściciel/właścicielka firmy ERDENTIKA w naturalnym otoczeniu pracy; profesjonalnie, ale bez sztywnej sesji korporacyjnej.\nLosowy kierunek kadru: lekki kadr z boku, dużo spokojnej przestrzeni po jednej stronie.\nKlimat: ciepła, naturalna atmosfera bez przesady.\nTło: recepcja, stanowisko pracy albo naturalny detal branżowy w tle.\nŚwiatło: jasny poranek, delikatny kontrast.\nStyl fotograficzny: editorial photo for a small local business website, natural light, shallow depth of field.\nZasady: fotorealistyczne zdjęcie, naturalne światło, realistyczna perspektywa; bez napisów, bez watermarków, bez tekstu na grafice; bez CGI, bez 3D, bez sztucznego renderu, bez plastikowego retuszu; bez agresywnej reklamy, bez kolażu, bez ramki, bez mockupu UI; kolory subtelnie zgodne z marką: primary #0ea5e9, secondary #e0f2fe, accent #14b8a6; styl strony: Medyczny jasny — Jasny, spokojny układ z miękkimi kartami i mocnym CTA.; charakter układu: radius sharp, dekoracje geometric, hero background-photo; naturalni ludzie tylko wtedy, gdy pasuje do branży; bez pozowania jak w stocku.\nDodatkowy zakaz: stockowy uścisk dłoni, przesadnie luksusowe pozowanie, nienaturalny uśmiech, selfie, mocny retusz twarzy.\nZapisz wygenerowany plik jako: public/media/owner.webp. W kodzie będzie używany jako: /media/owner.webp."
+    },
+    {
+      "id": "before-after-example-before",
+      "category": "before-after",
+      "priority": "MUST HAVE",
+      "title": "Przed/po — przykład PRZED",
+      "target": "/media/before.webp",
+      "saveAs": "public/media/before.webp",
+      "suggestedFileName": "erdentika-before-after-example-before.webp",
+      "aspect": "identyczny kadr jak PO, 4:3 albo 1:1, neutralne tło, takie samo światło",
+      "prompt": "Wygeneruj fotorealistyczną grafikę dla strony internetowej firmy ERDENTIKA.\nBranża: dentysta. Lokalizacja: Łódź, Józefa Elsnera 19, 92-504 Łódź.\nCel grafiki: lewa grafika porównania przed/po; realistyczny stan bazowy przed usługą.\nDocelowe użycie w projekcie: /media/before.webp.\nKadr / proporcje: identyczny kadr jak PO, 4:3 albo 1:1, neutralne tło, takie samo światło.\nCo ma być pokazane: przykład efektu pracy dla branży dentysta; stan przed usługą pokazany neutralnie i wiarygodnie.\nLosowy kierunek kadru: ujęcie z poziomu człowieka, bez sztucznej perspektywy i bez efektu reklamy stockowej.\nKlimat: jasny, lokalny i wiarygodny charakter.\nTło: miejsce pracy pokazane dyskretnie, bez chaosu i bez przypadkowych napisów.\nŚwiatło: miękkie światło dzienne z okna.\nStyl fotograficzny: premium but simple website photography, soft contrast, realistic colors.\nZasady: fotorealistyczne zdjęcie, naturalne światło, realistyczna perspektywa; bez napisów, bez watermarków, bez tekstu na grafice; bez CGI, bez 3D, bez sztucznego renderu, bez plastikowego retuszu; bez agresywnej reklamy, bez kolażu, bez ramki, bez mockupu UI; kolory subtelnie zgodne z marką: primary #0ea5e9, secondary #e0f2fe, accent #14b8a6; styl strony: Medyczny jasny — Jasny, spokojny układ z miękkimi kartami i mocnym CTA.; charakter układu: radius sharp, dekoracje geometric, hero background-photo; naturalni ludzie tylko wtedy, gdy pasuje do branży; bez pozowania jak w stocku.\nDodatkowy zakaz: ośmieszanie klienta, brud, drastyczne zbliżenia, inna osoba niż na zdjęciu PO, inne światło i inny kadr.\nZapisz wygenerowany plik jako: public/media/before.webp. W kodzie będzie używany jako: /media/before.webp."
+    },
+    {
+      "id": "before-after-example-after",
+      "category": "before-after",
+      "priority": "MUST HAVE",
+      "title": "Przed/po — przykład PO",
+      "target": "/media/after.webp",
+      "saveAs": "public/media/after.webp",
+      "suggestedFileName": "erdentika-before-after-example-after.webp",
+      "aspect": "identyczny kadr jak PRZED, 4:3 albo 1:1, neutralne tło, takie samo światło",
+      "prompt": "Wygeneruj fotorealistyczną grafikę dla strony internetowej firmy ERDENTIKA.\nBranża: dentysta. Lokalizacja: Łódź, Józefa Elsnera 19, 92-504 Łódź.\nCel grafiki: prawa grafika porównania przed/po; realistyczny efekt po usłudze.\nDocelowe użycie w projekcie: /media/after.webp.\nKadr / proporcje: identyczny kadr jak PRZED, 4:3 albo 1:1, neutralne tło, takie samo światło.\nCo ma być pokazane: naturalny efekt po usłudze w branży dentysta; poprawa widoczna, ale nieprzerysowana.\nLosowy kierunek kadru: symetryczny, spokojny kadr z dużą ilością światła.\nKlimat: spokojny, profesjonalny klimat.\nTło: jasna ściana, fragment wyposażenia i spokojna głębia ostrości.\nŚwiatło: neutralne światło wnętrza, bez mocnych cieni.\nStyl fotograficzny: real-life reportage style, clean composition, authentic location, no stock-photo feeling.\nZasady: fotorealistyczne zdjęcie, naturalne światło, realistyczna perspektywa; bez napisów, bez watermarków, bez tekstu na grafice; bez CGI, bez 3D, bez sztucznego renderu, bez plastikowego retuszu; bez agresywnej reklamy, bez kolażu, bez ramki, bez mockupu UI; kolory subtelnie zgodne z marką: primary #0ea5e9, secondary #e0f2fe, accent #14b8a6; styl strony: Medyczny jasny — Jasny, spokojny układ z miękkimi kartami i mocnym CTA.; charakter układu: radius sharp, dekoracje geometric, hero background-photo; naturalni ludzie tylko wtedy, gdy pasuje do branży; bez pozowania jak w stocku.\nDodatkowy zakaz: inna osoba, inny obiekt, inne tło, ekstremalny retusz, nierealistyczna transformacja, efekt reklamy premium.\nZapisz wygenerowany plik jako: public/media/after.webp. W kodzie będzie używany jako: /media/after.webp."
+    },
+    {
+      "id": "gallery-place",
+      "category": "gallery",
+      "priority": "MUST HAVE",
+      "title": "Galeria — miejsce",
+      "target": "/media/gallery-1.webp",
+      "saveAs": "public/media/gallery-1.webp",
+      "suggestedFileName": "erdentika-gallery-place.webp",
+      "aspect": "zgodnie z gallery.aspect z configu: square; najbezpieczniej 4:3/photo, naturalne światło",
+      "prompt": "Wygeneruj fotorealistyczną grafikę dla strony internetowej firmy ERDENTIKA.\nBranża: dentysta. Lokalizacja: Łódź, Józefa Elsnera 19, 92-504 Łódź.\nCel grafiki: pierwsza grafika galerii pokazująca miejsce / wnętrze / atmosferę firmy.\nDocelowe użycie w projekcie: /media/gallery-1.webp.\nKadr / proporcje: zgodnie z gallery.aspect z configu: square; najbezpieczniej 4:3/photo, naturalne światło.\nCo ma być pokazane: miejsce firmy ERDENTIKA: wnętrze, recepcja, stanowisko pracy albo spokojny fragment lokalu.\nLosowy kierunek kadru: symetryczny, spokojny kadr z dużą ilością światła.\nKlimat: jasny, lokalny i wiarygodny charakter.\nTło: jasna ściana, fragment wyposażenia i spokojna głębia ostrości.\nŚwiatło: neutralne światło wnętrza, bez mocnych cieni.\nStyl fotograficzny: real-life reportage style, clean composition, authentic location, no stock-photo feeling.\nZasady: fotorealistyczne zdjęcie, naturalne światło, realistyczna perspektywa; bez napisów, bez watermarków, bez tekstu na grafice; bez CGI, bez 3D, bez sztucznego renderu, bez plastikowego retuszu; bez agresywnej reklamy, bez kolażu, bez ramki, bez mockupu UI; kolory subtelnie zgodne z marką: primary #0ea5e9, secondary #e0f2fe, accent #14b8a6; styl strony: Medyczny jasny — Jasny, spokojny układ z miękkimi kartami i mocnym CTA.; charakter układu: radius sharp, dekoracje geometric, hero background-photo; naturalni ludzie tylko wtedy, gdy pasuje do branży; bez pozowania jak w stocku.\nDodatkowy zakaz: puste renderowane wnętrze, chaos, widoczne cudze logo, numery rejestracyjne, tekst na tablicach.\nZapisz wygenerowany plik jako: public/media/gallery-1.webp. W kodzie będzie używany jako: /media/gallery-1.webp."
+    },
+    {
+      "id": "gallery-service",
+      "category": "gallery",
+      "priority": "MUST HAVE",
+      "title": "Galeria — usługa w trakcie",
+      "target": "/media/gallery-2.webp",
+      "saveAs": "public/media/gallery-2.webp",
+      "suggestedFileName": "erdentika-gallery-service.webp",
+      "aspect": "zgodnie z gallery.aspect z configu: square; najbezpieczniej 4:3/photo, naturalne światło",
+      "prompt": "Wygeneruj fotorealistyczną grafikę dla strony internetowej firmy ERDENTIKA.\nBranża: dentysta. Lokalizacja: Łódź, Józefa Elsnera 19, 92-504 Łódź.\nCel grafiki: druga grafika galerii pokazująca usługę w trakcie pracy, ale bez przesadnej dosłowności.\nDocelowe użycie w projekcie: /media/gallery-2.webp.\nKadr / proporcje: zgodnie z gallery.aspect z configu: square; najbezpieczniej 4:3/photo, naturalne światło.\nCo ma być pokazane: naturalne pokazanie pracy/usługi w branży dentysta; ręce przy pracy, detal stanowiska albo spokojna scena obsługi.\nLosowy kierunek kadru: symetryczny, spokojny kadr z dużą ilością światła.\nKlimat: czysty, uporządkowany, nowoczesny klimat.\nTło: fragment wnętrza firmy w tle.\nŚwiatło: światło naturalne zmieszane z subtelnym oświetleniem wnętrza.\nStyl fotograficzny: natural documentary photo, miękkie światło dzienne, realistyczna perspektywa.\nZasady: fotorealistyczne zdjęcie, naturalne światło, realistyczna perspektywa; bez napisów, bez watermarków, bez tekstu na grafice; bez CGI, bez 3D, bez sztucznego renderu, bez plastikowego retuszu; bez agresywnej reklamy, bez kolażu, bez ramki, bez mockupu UI; kolory subtelnie zgodne z marką: primary #0ea5e9, secondary #e0f2fe, accent #14b8a6; styl strony: Medyczny jasny — Jasny, spokojny układ z miękkimi kartami i mocnym CTA.; charakter układu: radius sharp, dekoracje geometric, hero background-photo; naturalni ludzie tylko wtedy, gdy pasuje do branży; bez pozowania jak w stocku.\nDodatkowy zakaz: drastyczne detale, twarz klienta w niekomfortowej sytuacji, sztuczne uśmiechy do kamery, medyczna przesada.\nZapisz wygenerowany plik jako: public/media/gallery-2.webp. W kodzie będzie używany jako: /media/gallery-2.webp."
+    },
+    {
+      "id": "gallery-artifact",
+      "category": "gallery",
+      "priority": "MUST HAVE",
+      "title": "Galeria — artefakt pracy",
+      "target": "/media/gallery-3.webp",
+      "saveAs": "public/media/gallery-3.webp",
+      "suggestedFileName": "erdentika-gallery-artifact.webp",
+      "aspect": "zgodnie z gallery.aspect z configu: square; najbezpieczniej 4:3/photo, naturalne światło",
+      "prompt": "Wygeneruj fotorealistyczną grafikę dla strony internetowej firmy ERDENTIKA.\nBranża: dentysta. Lokalizacja: Łódź, Józefa Elsnera 19, 92-504 Łódź.\nCel grafiki: trzecia grafika galerii pokazująca artefakt związany z daną pracą: narzędzie, materiał, detal efektu albo element wyposażenia.\nDocelowe użycie w projekcie: /media/gallery-3.webp.\nKadr / proporcje: zgodnie z gallery.aspect z configu: square; najbezpieczniej 4:3/photo, naturalne światło.\nCo ma być pokazane: estetyczny detal związany z pracą firmy ERDENTIKA i branżą dentysta; narzędzie, materiał, produkt pomocniczy lub finalny detal.\nLosowy kierunek kadru: naturalny detal na pierwszym planie i rozmyte tło miejsca pracy.\nKlimat: czysty, uporządkowany, nowoczesny klimat.\nTło: recepcja, stanowisko pracy albo naturalny detal branżowy w tle.\nŚwiatło: jasny poranek, delikatny kontrast.\nStyl fotograficzny: editorial photo for a small local business website, natural light, shallow depth of field.\nZasady: fotorealistyczne zdjęcie, naturalne światło, realistyczna perspektywa; bez napisów, bez watermarków, bez tekstu na grafice; bez CGI, bez 3D, bez sztucznego renderu, bez plastikowego retuszu; bez agresywnej reklamy, bez kolażu, bez ramki, bez mockupu UI; kolory subtelnie zgodne z marką: primary #0ea5e9, secondary #e0f2fe, accent #14b8a6; styl strony: Medyczny jasny — Jasny, spokojny układ z miękkimi kartami i mocnym CTA.; charakter układu: radius sharp, dekoracje geometric, hero background-photo; naturalni ludzie tylko wtedy, gdy pasuje do branży; bez pozowania jak w stocku.\nDodatkowy zakaz: logo producentów, tekst na opakowaniach, bałagan, ostre nieprzyjemne narzędzia jako główny motyw.\nZapisz wygenerowany plik jako: public/media/gallery-3.webp. W kodzie będzie używany jako: /media/gallery-3.webp."
+    }
+  ]
+}

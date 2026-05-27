@@ -1,0 +1,2 @@
+'use client';import { motion } from 'framer-motion';
+export default function Reveal({children,from='left',delay=0}:{children:React.ReactNode;from?:'left'|'right'|'bottom';delay?:number}){const x=from==='left'?-48:from==='right'?48:0;const y=from==='bottom'?36:0;return <motion.div initial={{opacity:0,x,y}} whileInView={{opacity:1,x:0,y:0}} viewport={{once:true,amount:.18}} transition={{duration:.65,ease:'easeOut',delay}}>{children}</motion.div>}
